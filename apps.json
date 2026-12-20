@@ -1,18 +1,18 @@
 ﻿[
   {
-    "icon": "icons/qrcode.png",
+    "icon": "icons/qrcode.png?v=2",
     "name": "QR & Barcode: Scan and Create",
     "description": "Fast and reliable QR code & barcode scanner. Instantly scan, copy, and open codes with ease.",
     "link": "https://play.google.com/store/apps/details?id=com.graylight.qrcodescanner"
   },
   {
-    "icon": "icons/colorpicker.png",
+    "icon": "icons/colorpicker.png?v=2",
     "name": "Color Picker: Palette & HEX",
     "description": "Quickly pick, copy, and use colors seamlessly in your projects with precision.",
     "link": "https://play.google.com/store/apps/details?id=com.graylight.colorpicker"
   },
   {
-    "icon": "icons/keyforge.png",
+    "icon": "icons/keyforge.png?v=2",
     "name": "Strong Password Generator",
     "description": "Generate strong, truly random passwords and PINs. Secure and customizable for your needs.",
     "link": "https://play.google.com/store/apps/details?id=com.graylight.keyforge"

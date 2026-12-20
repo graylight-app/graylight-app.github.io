@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img"><title>Gray Light</title>
+      <g transform="translate(106 106) scale(1.5)">
+      <g fill="none" stroke-linecap="round">
+        <path d="M23.87 64.50 A84 84 0 0 1 176.13 64.50 M176.13 135.50 A84 84 0 0 1 23.87 135.50" stroke="#2C3742" stroke-width="13"/>
+        <path d="M54.13 67.88 A56 56 0 0 1 145.87 67.88 M145.87 132.12 A56 56 0 0 1 54.13 132.12" stroke="#2FA3C4" stroke-width="11"/>
+      </g>
+      <circle cx="100" cy="100" r="12" fill="#F4B740"/></g></svg>

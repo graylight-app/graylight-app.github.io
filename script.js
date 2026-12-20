@@ -17,7 +17,6 @@ document.addEventListener('DOMContentLoaded', () => {
         })
         .then(data => {
             appsData = data;
-            populateHero();
             populateRail();
         })
         .catch(err => {
@@ -28,26 +27,6 @@ document.addEventListener('DOMContentLoaded', () => {
     // 192px thumbnails keep the page light; fall back to the full icon if one is missing.
     function thumbSrc(icon) {
         return icon.replace(/^icons\//, 'icons/thumb/');
-    }
-
-    /* --- Hero icon wall --- */
-    function populateHero() {
-        const wall = document.getElementById('heroIcons');
-        if (!wall) return;
-        wall.innerHTML = '';
-        appsData.forEach((app, idx) => {
-            const link = document.createElement('a');
-            link.className = 'wall-icon';
-            link.href = app.link;
-            link.target = '_blank';
-            link.rel = 'noopener noreferrer';
-            link.setAttribute('role', 'listitem');
-            link.setAttribute('aria-label', `${app.name} on Google Play`);
-            link.dataset.name = app.name;
-            link.style.setProperty('--i', idx);
-            link.innerHTML = `<img src="${thumbSrc(app.icon)}" alt="" width="96" height="96" decoding="async" onerror="this.onerror=null;this.src='${app.icon}'">`;
-            wall.appendChild(link);
-        });
     }
 
     /* --- Apps rail (horizontal scroll, two rows on desktop) --- */

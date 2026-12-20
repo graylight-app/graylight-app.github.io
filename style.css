@@ -5,7 +5,7 @@
 
 :root {
     --font-body: 'Geist', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-    --font-display: 'Newsreader', Georgia, 'Times New Roman', serif;
+    --font-display: 'Quicksand', 'Geist', system-ui, sans-serif;
 
     /* Light theme */
     --bg: #f7f9fb;
@@ -99,9 +99,9 @@ ul {
 
 h1, h2, h3 {
     font-family: var(--font-display);
-    font-weight: 500;
+    font-weight: 600;
     color: var(--ink);
-    letter-spacing: -0.02em;
+    letter-spacing: -0.01em;
     line-height: 1.1;
 }
 
@@ -368,109 +368,15 @@ body.dark-mode .theme-toggle .moon-icon {
     gap: 0.75rem;
 }
 
-/* App icon wall: the memorable element */
+/* Hero artwork: one transparent PNG per theme, drawn large and downscaled so thin strokes stay smooth (the theme swap reuses .logo-img-light/-dark) */
 .hero-showcase {
     position: relative;
     min-width: 0;
 }
 
-.hero-showcase::before {
-    content: '';
-    position: absolute;
-    inset: -8% -6%;
-    background-image:
-        linear-gradient(var(--line) 1px, transparent 1px),
-        linear-gradient(90deg, var(--line) 1px, transparent 1px);
-    background-size: 36px 36px;
-    -webkit-mask-image: radial-gradient(ellipse at center, #000 20%, transparent 72%);
-    mask-image: radial-gradient(ellipse at center, #000 20%, transparent 72%);
-    opacity: 0.7;
-    pointer-events: none;
-}
-
-.icon-wall {
-    position: relative;
-    display: grid;
-    grid-template-columns: repeat(11, minmax(0, 1fr));
-    gap: clamp(0.5rem, 1.4vw, 1rem) 0;
-    aspect-ratio: 11 / 4.5;
-}
-
-.wall-icon {
-    position: relative;
-    grid-column: span 2;
-    display: block;
-    width: 88%;
-    aspect-ratio: 1;
-    justify-self: center;
-    border-radius: 22%;
-    background: #fff;
-    box-shadow: 0 0 0 1px var(--line-strong), var(--shadow-md);
-    text-decoration: none;
-    transition: transform var(--t-med) var(--ease), box-shadow var(--t-med) var(--ease);
-    animation: wall-in 520ms var(--ease) backwards;
-    animation-delay: calc(var(--i, 0) * 45ms);
-}
-
-.wall-icon:nth-child(6) {
-    grid-column: 2 / span 2;
-}
-
-.wall-icon img {
+.hero-art {
     width: 100%;
-    height: 100%;
-    border-radius: inherit;
-    object-fit: cover;
-}
-
-.wall-icon:hover {
-    transform: translateY(-4px);
-}
-
-@media (hover: hover) {
-    .wall-icon::after {
-        content: attr(data-name);
-        position: absolute;
-        left: 50%;
-        bottom: calc(100% + 10px);
-        transform: translateX(-50%) translateY(4px);
-        padding: 0.3rem 0.6rem;
-        background: var(--btn-bg);
-        color: var(--btn-fg);
-        border-radius: var(--radius-sm);
-        font-size: 0.78rem;
-        font-weight: 500;
-        white-space: nowrap;
-        opacity: 0;
-        pointer-events: none;
-        transition: opacity var(--t-fast) var(--ease), transform var(--t-fast) var(--ease);
-        z-index: 2;
-    }
-
-    .wall-icon:hover::after,
-    .wall-icon:focus-visible::after {
-        opacity: 1;
-        transform: translateX(-50%) translateY(0);
-    }
-}
-
-@keyframes wall-in {
-    from {
-        opacity: 0;
-        transform: translateY(12px) scale(0.96);
-    }
-    to {
-        opacity: 1;
-        transform: none;
-    }
-}
-
-.showcase-note {
-    position: relative;
-    margin-top: 1.25rem;
-    font-size: 0.9rem;
-    color: var(--muted);
-    text-align: center;
+    height: auto;
 }
 
 /* --- Sections --- */
@@ -694,7 +600,7 @@ body.dark-mode .theme-toggle .moon-icon {
 .facts dd {
     font-family: var(--font-display);
     font-size: 1.2rem;
-    font-weight: 500;
+    font-weight: 600;
     color: var(--ink);
 }
 
@@ -980,10 +886,6 @@ body.dark-mode .map-container iframe {
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;
-    }
-
-    .wall-icon {
-        animation: none;
     }
 
     *,

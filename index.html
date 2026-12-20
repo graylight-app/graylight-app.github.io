@@ -12,17 +12,17 @@
     <meta property="og:site_name" content="Gray Light">
     <meta property="og:title" content="Gray Light | Lightweight Android Apps">
     <meta property="og:description" content="Gray Light builds lightweight, fast Android utility apps: QR scanner, color picker, focus timer and more.">
-    <meta property="og:image" content="icons/graylight-logo-dark.png">
-    <meta name="twitter:card" content="summary">
+    <meta property="og:image" content="icons/graylight-og.png">
+    <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Gray Light | Lightweight Android Apps">
     <meta name="twitter:description" content="Gray Light builds lightweight, fast Android utility apps: QR scanner, color picker, focus timer and more.">
-    <meta name="twitter:image" content="icons/graylight-logo-dark.png">
+    <meta name="twitter:image" content="icons/graylight-og.png">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
         "@type": "Organization",
         "name": "Gray Light",
-        "logo": "icons/graylight-logo-dark.png",
+        "logo": "icons/graylight-icon-512.png",
         "email": "graylight.destek@gmail.com",
         "contactPoint": {
             "@type": "ContactPoint",
@@ -36,13 +36,13 @@
         }
     }
     </script>
-    <link rel="icon" type="image/svg+xml" href="icons/graylight-logo.svg">
-    <link rel="icon" type="image/png" href="icons/graylight-logo-dark.png">
+    <link rel="icon" type="image/svg+xml" href="icons/graylight-icon.svg">
+    <link rel="icon" type="image/png" href="icons/graylight-icon-512.png">
 
-    <!-- Fonts: Newsreader (headings), Geist (body). Two families, few weights, swap to avoid blocking text. -->
+    <!-- Fonts: Quicksand (headings, rounded monoline like the logo wordmark), Geist (body). Two families, few weights, swap to avoid blocking text. -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
     <script src="apps-data.js" defer></script>
@@ -56,9 +56,9 @@
 <header class="header">
     <nav class="container navbar" aria-label="Main">
         <a href="#home" class="logo" id="logoLink" aria-label="Gray Light, home">
-            <!-- Two PNG lockups (1536x336, 6x), swapped by theme in CSS. -->
-            <img class="logo-img logo-img-light" src="icons/graylight-lockup-light.png" width="1536" height="336" alt="">
-            <img class="logo-img logo-img-dark" src="icons/graylight-lockup-dark.png" width="1536" height="336" alt="">
+            <!-- Two vector lockups, swapped by theme in CSS. -->
+            <img class="logo-img logo-img-light" src="icons/graylight-lockup-light.png" width="848" height="216" alt="">
+            <img class="logo-img logo-img-dark" src="icons/graylight-lockup-dark.png" width="848" height="216" alt="">
         </a>
         <div class="nav-right">
             <ul class="nav-menu" id="navMenu">
@@ -99,7 +99,7 @@
 </header>
 
 <main id="main">
-    <!-- Hero: the apps themselves are the visual -->
+    <!-- Hero: the brand artwork, scattered tool pieces made whole by the light (same as the Play header) -->
     <section id="home" class="hero">
         <div class="container hero-grid">
             <div class="hero-copy">
@@ -111,8 +111,8 @@
                 </div>
             </div>
             <div class="hero-showcase">
-                <div class="icon-wall" id="heroIcons" role="list" aria-label="Gray Light apps"></div>
-                <p class="showcase-note">Select an icon to open the app on Google Play.</p>
+                <img class="hero-art logo-img-light" src="icons/hero-light.png" width="2780" height="1680" alt="">
+                <img class="hero-art logo-img-dark" src="icons/hero-dark.png" width="2780" height="1680" alt="">
             </div>
         </div>
     </section>

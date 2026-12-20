@@ -44,9 +44,10 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="style.css">
+    <!-- Bump ?v= on style.css, script.js and re-used image names with each redesign: Pages caches them for 10 minutes. -->
+    <link rel="stylesheet" href="style.css?v=2">
     <script src="apps-data.js" defer></script>
-    <script src="script.js" defer></script>
+    <script src="script.js?v=2" defer></script>
 </head>
 <body>
 
@@ -56,9 +57,9 @@
 <header class="header">
     <nav class="container navbar" aria-label="Main">
         <a href="#home" class="logo" id="logoLink" aria-label="Gray Light, home">
-            <!-- Two vector lockups, swapped by theme in CSS. -->
-            <img class="logo-img logo-img-light" src="icons/graylight-lockup-light.png" width="848" height="216" alt="">
-            <img class="logo-img logo-img-dark" src="icons/graylight-lockup-dark.png" width="848" height="216" alt="">
+            <!-- Two PNG lockups (drawn large so the rings stay smooth), swapped by theme in CSS. -->
+            <img class="logo-img logo-img-light" src="icons/graylight-lockup-light.png?v=2" width="848" height="216" alt="">
+            <img class="logo-img logo-img-dark" src="icons/graylight-lockup-dark.png?v=2" width="848" height="216" alt="">
         </a>
         <div class="nav-right">
             <ul class="nav-menu" id="navMenu">
